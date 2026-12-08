@@ -8,7 +8,7 @@ Matching: o motor do livro de ofertas. Prioridade preço-tempo, execução parci
 
 Mantém o livro de ofertas de cada mercado: a melhor compra casa com a melhor venda, a quantidade é a menor das duas, o preço é o da ordem mais antiga e o lado é o da ordem que chegou. Uma conta nunca negocia com ela mesma. Processa as ordens de um mercado uma de cada vez, na ordem de chegada.
 
-A especificação completa (modelo, casos de uso, dados, testes) está na spec do serviço: [`sdd/services/matching.md`](https://github.com/erichenriquesm/software-architecture-practice/blob/main/sdd/services/matching.md). As regras de arquitetura valem para todos os serviços: [`sdd/01-principios.md`](https://github.com/erichenriquesm/software-architecture-practice/blob/main/sdd/01-principios.md).
+A especificação completa (modelo, casos de uso, dados, testes) está na spec do serviço: [`docs/sdd/services/matching.md`](https://github.com/erichenriquesm/software-architecture-practice/blob/main/docs/sdd/services/matching.md). As regras de arquitetura valem para todos os serviços: [`docs/sdd/01-principios.md`](https://github.com/erichenriquesm/software-architecture-practice/blob/main/docs/sdd/01-principios.md).
 
 ## Comece por aqui
 
